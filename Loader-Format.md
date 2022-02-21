@@ -1,0 +1,1 @@
+Engines frequently need to load data from a variety of sources.  Having a uniform way of loading and caching them is thus extremely useful.  Turtle has a loader / cache system which sues a simple consistent API to do that loading. 
