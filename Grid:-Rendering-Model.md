@@ -1,12 +1,7 @@
 # Rendering Model
 
-In the grid/tile model objects are placed using (x,y) coordinates, and an optional z (depth) axis.  The x axis runs left to right.  The y axs into the screen (by default).
+The basic world model for source is a x,y coordinate on a flat (infinite) 2 dimensional plane.  Each tile is 1 unit high and wide.  The center of the tile is at an integer coordinate.  Hence the edges of the coordinates are at the half value.
 
-So a
+X coordinates give the dimension to east or west.  Y gives coordinates to the north and south. 
 
-The model is translation from x,y,z coordinates to the 2d plane.
-
-O
-
-The X axis, runs from left to right.  
-The Y axis runs up the screen.
+Z gives an altitude (or height).  By default the grid is a height 0.
